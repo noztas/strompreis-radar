@@ -34,7 +34,7 @@ def strompreis_daily():
         task_id="dbt_build",
         bash_command=(
             f"cd {PROJECT}/dbt/strompreis_radar && "
-            "/usr/local/airflow/dbt_venv/bin/dbt build --profiles-dir ."
+            "/usr/local/airflow/dbt_venv/bin/dbt build --profiles-dir . --no-partial-parse"
         ),
     )
 
