@@ -20,9 +20,9 @@
                   {
                     "value": "Strompreis-Radar: German day-ahead power prices",
                     "textStyle": {
-                      "fontSize": "20pt",
                       "fontWeight": "bold",
-                      "color": "#1F2937"
+                      "fontSize": "20pt",
+                      "color": "#1f2937"
                     }
                   }
                 ]
@@ -33,7 +33,7 @@
                     "value": "Moving a 1 MW machine (4 h a day) from 08:00 to the cheapest hours saves about 43% of the power cost.",
                     "textStyle": {
                       "fontSize": "12pt",
-                      "color": "#605E5C"
+                      "color": "#605e5c"
                     }
                   }
                 ]
