@@ -36,4 +36,6 @@ models:
       +materialized: table
       +schema: gold
 
+vars:
+  ml_split_date: '2026-01-01'
 
